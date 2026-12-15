@@ -1,0 +1,53 @@
+=================================================================
+UNIVERSIDAD POLITECNICA SALESIANA
+PRACTICA DE LABORATORIO 04
+SIMULACION DE DISTRIBUCION URBANA
+=================================================================
+
+CONFIGURACION
+Jornadas solicitadas: 10000
+Semilla base: 2026
+Tamano de lote: 100
+Vehiculos: 2
+Probabilidad de incidente: 10.00%
+Demora por incidente: 20 min
+Modo: Secuencial
+Trabajadores: No aplica
+
+RESULTADOS GENERALES
+Jornadas completadas: 10000
+Total de entregas: 120000
+Entregas puntuales: 118416
+Entregas tardias: 1584
+Jornadas completamente puntuales: 8500
+Retraso total: 17842 min
+Costo total: $1,223,760.00
+
+INDICADORES EMPRESARIALES
+Entregas puntuales: 98.6800%
+Jornadas puntuales: 85.0000%
+Retraso promedio por entrega: 0.1487 min
+Costo promedio diario: $122.3760
+
+RESULTADOS POR VEHICULO
+
+Vehiculo: V1
+  Puntuales: 59522
+  Tardias: 478
+  Puntualidad: 99.2033%
+
+Vehiculo: V2
+  Puntuales: 58894
+  Tardias: 1106
+  Puntualidad: 98.1567%
+
+EVALUACION EMPRESARIAL
+Meta de jornadas puntuales: 95.00%
+Cumplimiento: NO CUMPLE
+
+RENDIMIENTO
+Estado: completa
+Progreso: 100.00%
+Tiempo: 0.159937 segundos
+Rendimiento: 62524.74 jornadas/segundo
+=================================================================
