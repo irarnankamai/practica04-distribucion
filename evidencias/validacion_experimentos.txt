@@ -1,0 +1,13 @@
+===========================================================================
+RESULTADOS EXPERIMENTALES
+===========================================================================
+N= 10000 | multiproceso | P=1 | T=1.037944 s | S=0.5790x
+N= 10000 | multiproceso | P=2 | T=0.674839 s | S=0.8906x
+N= 10000 | secuencial   | P=0 | T=0.601018 s | S=1.0000x
+N=100000 | multiproceso | P=1 | T=8.222372 s | S=0.7716x
+N=100000 | multiproceso | P=2 | T=4.185804 s | S=1.5156x
+N=100000 | secuencial   | P=0 | T=6.344121 s | S=1.0000x
+
+18 mediciones verificadas.
+Equivalencia de resultados: CORRECTA
+Resumen y graficas generados.

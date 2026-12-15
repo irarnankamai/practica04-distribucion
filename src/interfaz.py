@@ -9,6 +9,7 @@ from src.configuracion import Configuracion
 from src.secuencial import EjecutorSecuencial
 from src.multiproceso import EjecutorMultiproceso
 from src.resultados import AcumuladorResultados
+from src.experimentos import RegistroExperimentos
 
 
 @dataclass
@@ -44,6 +45,7 @@ class AplicacionGUI:
 
         self.ultima_secuencial = None
         self.ultima_paralela = None
+        self.experimentos = RegistroExperimentos()
 
         self.ejecutando = False
         self.cerrando = False
@@ -793,19 +795,33 @@ class AplicacionGUI:
             state="normal" if activo else "disabled"
         )
 
+    
     def iniciar(self, modo):
 
         if self.ejecutando or self.cerrando:
             return
 
         try:
-
             config = self.leer_configuracion(modo)
 
         except (ValueError, TypeError) as error:
 
             messagebox.showerror(
                 "Configuracion invalida",
+                str(error),
+                parent=self.ventana
+            )
+
+            return
+
+        # Registrar el entorno antes de iniciar el cronometro.
+        try:
+            self.experimentos.guardar_entorno(self)
+
+        except OSError as error:
+
+            messagebox.showerror(
+                "Error de registro experimental",
                 str(error),
                 parent=self.ventana
             )
@@ -842,7 +858,6 @@ class AplicacionGUI:
         )
 
         try:
-
             self.ejecutor.iniciar()
 
         except Exception as error:
@@ -856,6 +871,7 @@ class AplicacionGUI:
             self.INTERVALO_MS,
             self.procesar
         )
+
 
     def procesar(self):
 
@@ -1050,6 +1066,7 @@ class AplicacionGUI:
             "Cancelacion cooperativa solicitada."
         )
 
+   
     def finalizar_ejecucion(self):
 
         ejecutor = self.ejecutor
@@ -1104,6 +1121,21 @@ class AplicacionGUI:
             f"Tiempo: {ejecutor.segundos:.6f} s"
         )
 
+        # Guardar la medicion fuera del tiempo medido.
+        try:
+
+            mensaje = self.experimentos.guardar_medicion(
+                registro
+            )
+
+            self.escribir_registro(mensaje)
+
+        except Exception as error:
+
+            self.escribir_registro(
+                f"ERROR al guardar experimento: {error}"
+            )
+
         self.actualizar_comparacion()
 
         self.bloquear_controles(False)
@@ -1111,6 +1143,7 @@ class AplicacionGUI:
         if self.cerrando:
 
             self.ventana.destroy()
+
 
     def actualizar_comparacion(self):
 

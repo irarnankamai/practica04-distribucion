@@ -1,0 +1,25 @@
+{
+    "fecha": "2026-12-15T15:18:07",
+    "sistema_operativo": "Windows-11-10.0.26300-SP0",
+    "procesador": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "arquitectura": "AMD64",
+    "nucleos_fisicos": 10,
+    "nucleos_logicos": 12,
+    "ram_total_gib": 7.68,
+    "ram_disponible_gib": 1.33,
+    "python": "3.14.0",
+    "ejecutable_python": "C:\\dev\\practica04-distribucion\\.venv\\Scripts\\python.exe",
+    "interfaz_grafica": "Tkinter",
+    "version_tk": "8.6.15",
+    "contexto_multiprocessing": "spawn",
+    "intervalo_procesamiento_ms": 10,
+    "intervalo_visual_segundos": 0.1,
+    "bloque_secuencial": 500,
+    "repeticiones_por_configuracion": 3,
+    "jornadas_experimentales": [
+        10000,
+        100000
+    ],
+    "origen_mediciones": "Interfaz grafica",
+    "temporizador": "time.perf_counter"
+}

@@ -1,0 +1,83 @@
+test_archivo_inexistente (test_configuracion.TestConfiguracion.test_archivo_inexistente) ... ok
+test_campo_faltante (test_configuracion.TestConfiguracion.test_campo_faltante) ... ok
+test_cliente_duplicado (test_configuracion.TestConfiguracion.test_cliente_duplicado) ... ok
+test_configuracion_original (test_configuracion.TestConfiguracion.test_configuracion_original) ... ok
+test_costo_base (test_configuracion.TestConfiguracion.test_costo_base) ... ok
+test_demora_invalida (test_configuracion.TestConfiguracion.test_demora_invalida) ... ok
+test_dias_invalidos (test_configuracion.TestConfiguracion.test_dias_invalidos) ... ok
+test_hora_invalida (test_configuracion.TestConfiguracion.test_hora_invalida) ... ok
+test_horarios (test_configuracion.TestConfiguracion.test_horarios) ... ok
+test_json_invalido (test_configuracion.TestConfiguracion.test_json_invalido) ... ok
+test_lote_invalido (test_configuracion.TestConfiguracion.test_lote_invalido) ... ok
+test_probabilidad_invalida (test_configuracion.TestConfiguracion.test_probabilidad_invalida) ... ok
+test_probabilidades_extremas (test_configuracion.TestConfiguracion.test_probabilidades_extremas) ... ok
+test_semilla_invalida (test_configuracion.TestConfiguracion.test_semilla_invalida) ... ok
+test_trabajadores_invalidos (test_configuracion.TestConfiguracion.test_trabajadores_invalidos) ... ok
+test_vehiculos_y_entregas (test_configuracion.TestConfiguracion.test_vehiculos_y_entregas) ... ok
+test_cancelacion_cooperativa (test_multiproceso.TestMultiproceso.test_cancelacion_cooperativa) ... ok
+test_cancelacion_inmediata (test_multiproceso.TestMultiproceso.test_cancelacion_inmediata) ... ok
+test_contexto_spawn (test_multiproceso.TestMultiproceso.test_contexto_spawn) ... ok
+test_equivalencia_dos_trabajadores (test_multiproceso.TestMultiproceso.test_equivalencia_dos_trabajadores) ... ok
+test_equivalencia_un_trabajador (test_multiproceso.TestMultiproceso.test_equivalencia_un_trabajador) ... ok
+test_lote_mayor_que_dias (test_multiproceso.TestMultiproceso.test_lote_mayor_que_dias) ... ok
+test_lote_parcial_23_dias (test_multiproceso.TestMultiproceso.test_lote_parcial_23_dias) ... ok
+test_probabilidad_cero (test_multiproceso.TestMultiproceso.test_probabilidad_cero) ... ok
+test_probabilidad_uno (test_multiproceso.TestMultiproceso.test_probabilidad_uno) ... ok
+test_cantidad_invalida_jornadas (test_robustez.TestRobustez.test_cantidad_invalida_jornadas) ... ok
+test_error_interno_trabajador (test_robustez.TestRobustez.test_error_interno_trabajador) ... ok
+test_liberacion_recursos_ante_fallos (test_robustez.TestRobustez.test_liberacion_recursos_ante_fallos) ... ok
+test_lote_duplicado (test_robustez.TestRobustez.test_lote_duplicado) ... ok
+test_lotes_faltantes (test_robustez.TestRobustez.test_lotes_faltantes) ... ok
+test_recuperacion_despues_fallo (test_robustez.TestRobustez.test_recuperacion_despues_fallo) ... ok
+test_salida_inesperada_trabajador (test_robustez.TestRobustez.test_salida_inesperada_trabajador) ... ok
+test_23_dias_lote_10 (test_simulacion.TestSimulacion.test_23_dias_lote_10) ... ok
+test_cancelacion_secuencial (test_simulacion.TestSimulacion.test_cancelacion_secuencial) ... ok
+test_combinacion_acumuladores (test_simulacion.TestSimulacion.test_combinacion_acumuladores) ... ok
+test_consistencia_costos (test_simulacion.TestSimulacion.test_consistencia_costos) ... ok
+test_costo_jornada (test_simulacion.TestSimulacion.test_costo_jornada) ... ok
+test_incidente_agrega_demora (test_simulacion.TestSimulacion.test_incidente_agrega_demora) ... ok
+test_indicadores_sin_datos (test_simulacion.TestSimulacion.test_indicadores_sin_datos) ... ok
+test_jornada_completa (test_simulacion.TestSimulacion.test_jornada_completa) ... ok
+test_limite_puntualidad (test_simulacion.TestSimulacion.test_limite_puntualidad) ... ok
+test_probabilidad_cero (test_simulacion.TestSimulacion.test_probabilidad_cero) ... ok
+test_probabilidad_uno (test_simulacion.TestSimulacion.test_probabilidad_uno) ... ok
+test_reproducibilidad (test_simulacion.TestSimulacion.test_reproducibilidad) ... ok
+test_semilla_por_jornada (test_simulacion.TestSimulacion.test_semilla_por_jornada) ... ok
+test_tres_sorteos_probabilidades_extremas (test_simulacion.TestSimulacion.test_tres_sorteos_probabilidades_extremas) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 4.959s
+
+OK
+
+Cancelacion: 263 jornadas; PID: [18000, 7472]; vivos: []
+
+Cantidad incorrecta de jornadas rechazada.
+
+Error interno detectado.
+Estado: fallida
+Jornadas recuperadas: 1
+Recursos cerrados: True
+
+Recursos liberados: trabajador_con_error
+
+Recursos liberados: trabajador_salida_inesperada
+
+Recursos liberados: trabajador_sin_resultados
+
+Lote duplicado rechazado.
+Acumuladores sin duplicacion.
+
+Lotes faltantes detectados.
+Enviados: 3
+Recibidos: 0
+Estado: fallida
+
+Recuperacion despues del fallo correcta.
+Jornadas: 23
+Entregas: 276
+Equivalencia secuencial: correcta.
+
+Salida inesperada detectada.
+Codigos: {20224: 7}
+Trabajadores vivos: []
