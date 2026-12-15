@@ -1,0 +1,42 @@
+test_cantidad_invalida_jornadas (pruebas.test_robustez.TestRobustez.test_cantidad_invalida_jornadas) ... ok
+test_error_interno_trabajador (pruebas.test_robustez.TestRobustez.test_error_interno_trabajador) ... ok
+test_liberacion_recursos_ante_fallos (pruebas.test_robustez.TestRobustez.test_liberacion_recursos_ante_fallos) ... ok
+test_lote_duplicado (pruebas.test_robustez.TestRobustez.test_lote_duplicado) ... ok
+test_lotes_faltantes (pruebas.test_robustez.TestRobustez.test_lotes_faltantes) ... ok
+test_recuperacion_despues_fallo (pruebas.test_robustez.TestRobustez.test_recuperacion_despues_fallo) ... ok
+test_salida_inesperada_trabajador (pruebas.test_robustez.TestRobustez.test_salida_inesperada_trabajador) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.154s
+
+OK
+
+Cantidad incorrecta de jornadas rechazada.
+
+Error interno detectado.
+Estado: fallida
+Jornadas recuperadas: 1
+Recursos cerrados: True
+
+Recursos liberados: trabajador_con_error
+
+Recursos liberados: trabajador_salida_inesperada
+
+Recursos liberados: trabajador_sin_resultados
+
+Lote duplicado rechazado.
+Acumuladores sin duplicacion.
+
+Lotes faltantes detectados.
+Enviados: 3
+Recibidos: 0
+Estado: fallida
+
+Recuperacion despues del fallo correcta.
+Jornadas: 23
+Entregas: 276
+Equivalencia secuencial: correcta.
+
+Salida inesperada detectada.
+Codigos: {19784: 7}
+Trabajadores vivos: []
