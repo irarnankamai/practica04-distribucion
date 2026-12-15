@@ -1,0 +1,21 @@
+test_archivo_inexistente (pruebas.test_configuracion.TestConfiguracion.test_archivo_inexistente) ... ok
+test_campo_faltante (pruebas.test_configuracion.TestConfiguracion.test_campo_faltante) ... ok
+test_cliente_duplicado (pruebas.test_configuracion.TestConfiguracion.test_cliente_duplicado) ... ok
+test_configuracion_original (pruebas.test_configuracion.TestConfiguracion.test_configuracion_original) ... ok
+test_costo_base (pruebas.test_configuracion.TestConfiguracion.test_costo_base) ... ok
+test_demora_invalida (pruebas.test_configuracion.TestConfiguracion.test_demora_invalida) ... ok
+test_dias_invalidos (pruebas.test_configuracion.TestConfiguracion.test_dias_invalidos) ... ok
+test_hora_invalida (pruebas.test_configuracion.TestConfiguracion.test_hora_invalida) ... ok
+test_horarios (pruebas.test_configuracion.TestConfiguracion.test_horarios) ... ok
+test_json_invalido (pruebas.test_configuracion.TestConfiguracion.test_json_invalido) ... ok
+test_lote_invalido (pruebas.test_configuracion.TestConfiguracion.test_lote_invalido) ... ok
+test_probabilidad_invalida (pruebas.test_configuracion.TestConfiguracion.test_probabilidad_invalida) ... ok
+test_probabilidades_extremas (pruebas.test_configuracion.TestConfiguracion.test_probabilidades_extremas) ... ok
+test_semilla_invalida (pruebas.test_configuracion.TestConfiguracion.test_semilla_invalida) ... ok
+test_trabajadores_invalidos (pruebas.test_configuracion.TestConfiguracion.test_trabajadores_invalidos) ... ok
+test_vehiculos_y_entregas (pruebas.test_configuracion.TestConfiguracion.test_vehiculos_y_entregas) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.013s
+
+OK
