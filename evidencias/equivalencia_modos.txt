@@ -1,0 +1,79 @@
+
+=================================================================
+MODO SECUENCIAL
+=================================================================
+Estado: completa
+Jornadas: 10000
+Entregas: 120000
+Puntuales: 118416
+Tardias: 1584
+Jornadas puntuales: 8500
+Retraso total: 17842
+Costo total: 1223760
+Puntualidad entregas: 98.68
+Puntualidad jornadas: 85.0
+Retraso promedio: 0.14868333333333333
+Costo promedio: 122.376
+Ruta V1: {'puntuales': 59522, 'tardias': 478, 'puntualidad_pct': 99.20333333333333}
+Ruta V2: {'puntuales': 58894, 'tardias': 1106, 'puntualidad_pct': 98.15666666666667}
+Tiempo: 0.155906 s
+
+=================================================================
+MULTIPROCESO: 1 TRABAJADOR(ES)
+=================================================================
+Estado: completa
+Jornadas: 10000
+Entregas: 120000
+Puntuales: 118416
+Tardias: 1584
+Jornadas puntuales: 8500
+Retraso total: 17842
+Costo total: 1223760
+Puntualidad entregas: 98.68
+Puntualidad jornadas: 85.0
+Retraso promedio: 0.14868333333333333
+Costo promedio: 122.376
+Ruta V1: {'puntuales': 59522, 'tardias': 478, 'puntualidad_pct': 99.20333333333333}
+Ruta V2: {'puntuales': 58894, 'tardias': 1106, 'puntualidad_pct': 98.15666666666667}
+Tiempo: 0.400752 s
+PID trabajadores: [8172]
+PID con resultados: [8172]
+Lotes enviados: 100
+Lotes recibidos: 100
+Codigos de salida: {8172: 0}
+Trabajadores vivos: []
+Recursos cerrados: True
+Errores: []
+Equivalencia exacta: True
+
+=================================================================
+MULTIPROCESO: 2 TRABAJADOR(ES)
+=================================================================
+Estado: completa
+Jornadas: 10000
+Entregas: 120000
+Puntuales: 118416
+Tardias: 1584
+Jornadas puntuales: 8500
+Retraso total: 17842
+Costo total: 1223760
+Puntualidad entregas: 98.68
+Puntualidad jornadas: 85.0
+Retraso promedio: 0.14868333333333333
+Costo promedio: 122.376
+Ruta V1: {'puntuales': 59522, 'tardias': 478, 'puntualidad_pct': 99.20333333333333}
+Ruta V2: {'puntuales': 58894, 'tardias': 1106, 'puntualidad_pct': 98.15666666666667}
+Tiempo: 0.333256 s
+PID trabajadores: [9856, 9376]
+PID con resultados: [9376, 9856]
+Lotes enviados: 100
+Lotes recibidos: 100
+Codigos de salida: {9856: 0, 9376: 0}
+Trabajadores vivos: []
+Recursos cerrados: True
+Errores: []
+Equivalencia exacta: True
+
+=================================================================
+VALIDACION DE EQUIVALENCIA CORRECTA
+=================================================================
