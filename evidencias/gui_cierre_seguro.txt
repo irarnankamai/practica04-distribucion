@@ -1,0 +1,8 @@
+Inicio: multiproceso | Jornadas: 1000000 | Semilla: 2026 | Lote: 100
+Cierre solicitado. Esperando trabajadores.
+Cancelacion cooperativa solicitada.
+PID trabajadores: [1952, 6756]
+Codigos de salida: {1952: 0, 6756: 0}
+Trabajadores vivos: []
+Recursos cerrados: True
+Fin: cancelada | Jornadas: 247703 | Tiempo: 11.182562 s

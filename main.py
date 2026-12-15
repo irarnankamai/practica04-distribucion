@@ -1,4 +1,6 @@
 from pathlib import Path
+import multiprocessing as mp
+import argparse
 
 from src.configuracion import Configuracion
 from src.secuencial import EjecutorSecuencial
@@ -11,7 +13,7 @@ ARCHIVO_JSON = (
 )
 
 
-def main():
+def ejecutar_secuencial_terminal():
 
     config = Configuracion.cargar_json(ARCHIVO_JSON)
 
@@ -152,5 +154,34 @@ def main():
     print("=" * 65)
 
 
+def main():
+
+    parser = argparse.ArgumentParser(
+        description="Simulacion de distribucion urbana"
+    )
+
+    parser.add_argument(
+        "--secuencial",
+        action="store_true",
+        help="Ejecutar simulacion desde la terminal"
+    )
+
+    argumentos = parser.parse_args()
+
+    if argumentos.secuencial:
+
+        ejecutar_secuencial_terminal()
+
+    else:
+
+        from src.interfaz import iniciar_gui
+
+        iniciar_gui(ARCHIVO_JSON)
+
+
 if __name__ == "__main__":
+
+    mp.freeze_support()
+
     main()
+    
