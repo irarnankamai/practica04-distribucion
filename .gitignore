@@ -1,0 +1,28 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuracion local de editores
+.vscode/
+.idea/
+
+# Archivos temporales de pruebas
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Variables de entorno
+.env
+.env.local
